@@ -79,4 +79,4 @@ More sample sizes, repeated optimized benchmarks, independent numerical referenc
 
 ## Development note
 
-Developed with AI-assisted code debugging; compiled, transferred, and experimentally tested on physical calculator hardware by Mariana Restrepo.
+AI-assisted code debugging; compiled, transferred, and experimentally tested on physical calculator hardware by Mariana Restrepo.
