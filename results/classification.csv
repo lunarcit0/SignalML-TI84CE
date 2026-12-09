@@ -1,0 +1,2 @@
+epochs,learning_rate,bce,test_samples,true_negative,false_positive,false_negative,true_positive,test_accuracy
+60,0.02,0.4587,12,6,0,0,6,1.0

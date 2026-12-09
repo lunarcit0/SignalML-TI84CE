@@ -1,0 +1,5 @@
+version,trial,samples,dft_seconds,fft_seconds,displayed_speedup,max_abs_spectral_error
+pre_optimization,1,128,12.4850,0.2232,55.94,0.00000298
+pre_optimization,2,128,12.4674,0.2232,55.85,0.00000298
+pre_optimization,3,128,12.4704,0.2234,55.82,0.00000298
+optimized,1,128,12.4577,0.2195,56.74,0.00000334
